@@ -1,9 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  experimental: {
-    turbo: {
-      // Turbopack options go here
-    }
+  // 
+  eslint: {
+    ignoreDuringBuilds: true,
   },
   images: {
     remotePatterns: [

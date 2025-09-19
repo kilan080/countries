@@ -35,10 +35,10 @@ export default function Page() {
 
     useEffect(() => {
         fetchCountryData();
-    }, [name]);
+    }, [fetchCountryData]);
 
     if (country === null) {
-        return <div className="p-8">No country data found for "{name}"</div>;
+         return <p>Country&apos;s borders are &quot;special&quot;</p>
     }
 
     return (
