@@ -59,7 +59,7 @@ export default function Main() {
                     className="pl-10 border rounded-md p-2 w-96"
                 />
             </div>
-            <div className='flex relative flex-start md:self-auto'>
+            <div className='flex relative items-start flex-start md:self-auto'>
                 <div 
                     onClick={() => setIsOpen(!isOpen)} 
                     className={`flex items-center justify-between cursor-pointer p-3 shadow-md transition-colors duration-200 ${
